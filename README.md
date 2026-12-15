@@ -3,6 +3,12 @@
 **서울 여의도를 무대로 한 1인칭 3D 파괴 샌드박스**  
 A first-person destruction sandbox set in a fictional reimagining of Yeouido, Seoul.
 
+**[Windows x64 게임 다운로드 · Download the game (ZIP, 119 MB)](https://github.com/t9t9/BREAKLINE-Yeouido/releases/download/windows-2026-12-15/BREAKLINE-Godot-Windows.zip)**　·　[실행 안내 · Release notes](https://github.com/t9t9/BREAKLINE-Yeouido/releases/tag/windows-2026-12-15)
+
+압축을 모두 풀고 `breakline.dll`과 같은 폴더에 있는 `BREAKLINE-Godot.exe`를 실행하세요. Vulkan 지원 그래픽 카드가 필요합니다.
+
+Extract the entire ZIP and run `BREAKLINE-Godot.exe` with `breakline.dll` in the same folder. Requires Vulkan. The game interface is in Korean.
+
 [![여의도역에서 고가철도까지 이어지는 16초 플레이 영상 · 16 seconds of gameplay](media/gameplay.gif)](media/00-BREAKLINE.mp4)
 
 [16초 플레이 하이라이트 · Watch the 16-second gameplay highlights](media/00-BREAKLINE.mp4)　·　[한국어](#kr)　·　[English](#en)　·　[Gallery](#gallery)
