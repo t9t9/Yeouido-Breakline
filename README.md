@@ -57,6 +57,12 @@ Select any in-game screenshot to open it at full resolution.
 |:---:|:---:|
 | [![한강공원 · Hangang Park](media/07-river.png)](media/07-river.png) | [![교차로의 불빛 · Light trails](media/08-salvo-trails.png)](media/08-salvo-trails.png) |
 
+### 07 · 미사일 폭격 유도장치 · Missile strike controller
+
+| 5초 카운트다운 · Five-second countdown | 연속 폭발 6/10 · Sixth impact of ten |
+|:---:|:---:|
+| [![단말기와 화면에 표시된 5초 카운트다운 · Countdown on the controller and HUD](media/13-salvo-countdown.png)](media/13-salvo-countdown.png) | [![여섯 번째 폭발과 연기 궤적 · Smoke trails and falling panels at the sixth impact](media/14-salvo-impact.png)](media/14-salvo-impact.png) |
+
 ### 도시의 다른 풍경 · More views of the city
 
 | 국제금융로 · IFC Mall | 횡단보도 · Street life |
